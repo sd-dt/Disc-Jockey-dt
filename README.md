@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | 原作 Disc Jockey | [SemmieDev/Disc-Jockey](https://github.com/SemmieDev/Disc-Jockey)（止于 1.7.0 / MC 1.21） | MIT |
 | 1.21.11 / 26.2 分支与新增功能 | [xjjakm/Disc-Jockey](https://github.com/xjjakm/Disc-Jockey)（`1.21.11`、`26.2` 分支） | MIT |
-| 本改版（Disc-Jockey-dt） | 本仓库 | MIT（沿用上游） |
+| 本改版（Disc-Jockey-dt） | 本仓库 | MIT-NC (MIT + No Claude) |
 
 本仓库以 xjjakm 的 **26.2 分支**为基线，把我们在 **1.21.11 移植线**上做的全部改动搬了过来，并修掉两处会影响实际播放的问题。
 
@@ -77,7 +77,7 @@
 
 ## 许可与致谢
 
-* 本仓库代码沿用上游 **MIT** 许可，见 [LICENSE](LICENSE)。按 MIT 要求，请保留原版权声明：
+* 本仓库代码采用 **MIT-NC**（MIT + No Claude）许可，见 [LICENSE](LICENSE)。请保留原版权声明：
   `Copyright (c) 2022 Semmieboy_YT`。
 * 作者署名（与 `fabric.mod.json` 一致）：
   * **SemmieDev** —— 原作者（Disc Jockey，上游止于 1.7.0 / MC 1.21）
